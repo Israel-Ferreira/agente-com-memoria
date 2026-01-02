@@ -1,0 +1,8 @@
+langchain
+langchain-community
+langchain_google_genai
+
+langgraph
+schedule
+python-dotenv
+yfinance
